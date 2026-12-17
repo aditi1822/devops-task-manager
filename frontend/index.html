@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevOps Task Manager</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">DOCKER · AWS · DEVOPS</p>
+      <h1>DevOps Task Manager</h1>
+      <p class="subtitle">A simple full-stack app for the Docker + AWS capstone.</p>
+    </header>
+
+    <form id="task-form" class="task-form">
+      <input id="task-title" type="text" placeholder="Enter a task..." maxlength="120" required />
+      <button type="submit">Add task</button>
+    </form>
+
+    <section class="status">
+      <span id="api-status" class="status-dot"></span>
+      <span id="status-text">Checking backend...</span>
+    </section>
+
+    <section>
+      <h2>Your tasks</h2>
+      <p id="empty-state">Loading tasks...</p>
+      <ul id="task-list"></ul>
+    </section>
+    <footer>Frontend → Node.js API → MySQL database</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f6fb; color: #182230; }
+.container { width: min(720px, 92%); margin: 56px auto; background: white; padding: 36px; border-radius: 16px; box-shadow: 0 12px 36px rgba(20,40,80,.08); }
+.eyebrow { color: #5268c9; font-size: 12px; font-weight: 700; letter-spacing: 2px; }
+h1 { margin: 8px 0; font-size: 34px; }
+.subtitle { color: #667085; margin-top: 8px; }
+.task-form { display: flex; gap: 10px; margin: 28px 0 18px; }
+input { flex: 1; min-width: 0; padding: 13px 14px; border: 1px solid #d0d5dd; border-radius: 8px; font-size: 15px; }
+button { border: 0; border-radius: 8px; padding: 0 20px; background: #4057c8; color: white; font-weight: 700; cursor: pointer; }
+button:hover { background: #3045ad; }
+.status { display: flex; align-items: center; gap: 9px; color: #667085; font-size: 13px; margin-bottom: 30px; }
+.status-dot { width: 9px; height: 9px; border-radius: 50%; background: #98a2b3; }
+.status-dot.online { background: #12b76a; }
+.status-dot.offline { background: #f04438; }
+h2 { font-size: 20px; }
+#empty-state { color: #98a2b3; }
+#task-list { list-style: none; padding: 0; }
+#task-list li { display: flex; align-items: center; justify-content: space-between; gap: 12px; border: 1px solid #eaecf0; border-radius: 8px; padding: 12px 14px; margin: 9px 0; }
+#task-list li button { padding: 8px 11px; background: #fee4e2; color: #b42318; }
+footer { margin-top: 34px; color: #98a2b3; font-size: 12px; text-align: center; }
+@media (max-width: 520px) { .container { padding: 24px; margin: 20px auto; } .task-form { flex-direction: column; } button { padding: 13px; } }
