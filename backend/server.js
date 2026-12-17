@@ -8,6 +8,7 @@ const PORT = process.env.PORT || 3000;
 app.use(cors());
 app.use(express.json());
 
+
 const dbConfig = {
   host: process.env.DB_HOST || "127.0.0.1",
   port: Number(process.env.DB_PORT || 3306),
@@ -15,8 +16,16 @@ const dbConfig = {
   password: process.env.DB_PASSWORD || "apppassword",
   database: process.env.DB_NAME || "taskmanager",
   waitForConnections: true,
-  connectionLimit: 10
+  connectionLimit: 10,
+  ssl: undefined,
+  enableKeepAlive: true,
+  flags: [],
+  authPlugins: {},
+  // Allow MySQL RSA public key retrieval for local Docker networking
+  enableCleartextPlugin: false,
+  allowPublicKeyRetrieval: true
 };
+
 
 let pool;
 

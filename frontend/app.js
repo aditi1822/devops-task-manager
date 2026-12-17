@@ -1,4 +1,4 @@
-const API_BASE = window.APP_API_URL || "http://localhost:3000";
+const API_BASE = window.APP_API_URL || "";
 const form = document.getElementById("task-form");
 const input = document.getElementById("task-title");
 const list = document.getElementById("task-list");
